@@ -1,0 +1,10 @@
+# external requirements
+openai
+mistralai
+backoff
+transformers==4.30.2
+pandas
+pyarrow
+torch
+scikit-learn
+shap
